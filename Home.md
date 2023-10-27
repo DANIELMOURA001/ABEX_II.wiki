@@ -11,8 +11,9 @@
       </tr>
     </table>
   </div>
-  <h2>ABEx II "Aprendizado Baseado em experiências </h2>
+  <h2>ABEx II "Aprendizado Baseado em experiências" </h2>
   <table border="1">
+<th>Ciência da Computação</th>
     <tr>
       <th>Grupo</th>
     </tr>
@@ -20,4 +21,5 @@
       <td> Bruno Guilherme de Moura<br>Daniel Henrique de Moura<br>Edson Leandro Soares<br>Vitor Rodi</td>
     </tr>
     <h2>Agendamento Posto De Saúde</h2>
+    
  
