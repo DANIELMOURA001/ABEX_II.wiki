@@ -80,10 +80,17 @@
     <li>Acesso a Informações Relevantes: Os usuários devem ter acesso a informações sobre os serviços oferecidos, profissionais de saúde disponíveis e requisitos pré-agendamento (preparativos, jejum, etc.).</li>
     <li>Acesso Restrito para Profissionais: Profissionais de saúde devem ter contas separadas
 
+## MATRIZ CSD
 ![MATRIZ CSD](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/MATRIZ%20CSD.png)
 
-![Descrição da Imagem](https://exemplo.com/imagem.jpg)
+## PROCESSO BPMN
+![PROCESSO BPMN](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/PROCESSO%20BPMN.jpeg)
 
-![Descrição da Imagem](https://exemplo.com/imagem.jpg)
+## REQUISITOS FUNCIONAIS NÃO FUNCIONAIS
+![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/2.jpg)
+![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/3.jpg)
+![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/4.jpg)
+![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/5.jpg)
+![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/6.jpg)
 
 
