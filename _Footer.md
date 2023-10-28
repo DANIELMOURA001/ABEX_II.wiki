@@ -81,16 +81,16 @@
     <li>Acesso Restrito para Profissionais: Profissionais de saúde devem ter contas separadas
 
 ## MATRIZ CSD
-![MATRIZ CSD](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/MATRIZ%20CSD.png)
+![MATRIZ CSD](https://github.com/DANIELMOURA001/ABEX_II/blob/main/Imagens_Wiki/MATRIZ%20CSD.png)
 
 ## PROCESSO BPMN
-![PROCESSO BPMN](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/PROCESSO%20BPMN.jpeg)
+![PROCESSO BPMN](https://github.com/DANIELMOURA001/ABEX_II/blob/main/Imagens_Wiki/PROCESSO%20BPMN.jpeg)
 
 ## REQUISITOS FUNCIONAIS NÃO FUNCIONAIS
-![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/2.jpg)
-![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/3.jpg)
-![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/4.jpg)
-![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/5.jpg)
-![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/6.jpg)
+![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/DANIELMOURA001/ABEX_II/blob/main/Imagens_Wiki/RequisitosFuncionais%26N%C3%A3oFuncionais/2.jpg)
+![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/DANIELMOURA001/ABEX_II/blob/main/Imagens_Wiki/RequisitosFuncionais%26N%C3%A3oFuncionais/3.jpg)
+![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/DANIELMOURA001/ABEX_II/blob/main/Imagens_Wiki/RequisitosFuncionais%26N%C3%A3oFuncionais/4.jpg)
+![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/DANIELMOURA001/ABEX_II/blob/main/Imagens_Wiki/RequisitosFuncionais%26N%C3%A3oFuncionais/5.jpg)
+![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/DANIELMOURA001/ABEX_II/blob/main/Imagens_Wiki/RequisitosFuncionais%26N%C3%A3oFuncionais/6.jpg)
 
 
