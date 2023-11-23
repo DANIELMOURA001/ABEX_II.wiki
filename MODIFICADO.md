@@ -234,5 +234,3 @@ Certificar-se de que o aplicativo funcione em uma variedade de dispositivos móv
 
 # 4. Referências
 
-
- 
