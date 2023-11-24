@@ -14,7 +14,7 @@
   <h2>ABEx II "Aprendizado Baseado em experiências" </h2>
   <table border="1">
     <tr>
-     <h2>Equipe (engenheiro e desenvolvedores) :</th>
+     <h2>Integrantes do Grupo:</th>
     </tr>
     <tr>
       <p> Bruno Guilherme de Moura<br>Daniel Henrique de Moura<br>Edson Leandro Soares<br>Vitor Rodi</td>
@@ -28,12 +28,7 @@
 **Reduzir os atrasos nas filas de postos de saúde e as longas esperas para atendimento, onde têm sido uma preocupação recorrente, e muitas vezes impactando negativamente a experiência dos pacientes. Esses atrasos podem ser atribuídos a uma série de fatores, incluindo a falta de profissionais de saúde disponíveis, o aumento na demanda por serviços médicos, infraestrutura inadequada e processos burocráticos. Essas demoras não apenas causam desconforto aos pacientes, mas também podem comprometer a eficácia dos tratamentos, uma vez que o diagnósticos e intervenções precoces são fundamentais para uma recuperação bem-sucedida. A implementação de tecnologias como sistemas de agendamento online, triagem prévia e a melhoria na gestão de recursos podem desempenhar um papel crucial na mitigação desses atrasos, garantindo uma distribuição mais eficiente e equitativa dos serviços de saúde à população.**
 
 ## 1.2. Plataforma de desenvolvimento
-Hardware e software necessários para o desenvolvimento do projeto:  
-Sistema Operacional Windows Server.  
-Banco de Dados MySQL, Servidor Web Apache, Nginx ou Microsoft IIS.  
-Linguagens de Programação Python ou Java (Spring), Front-end HTML, CSS, JavaScript para o desenvolvimento da interface do usuário.  
-Controle de Versão Git para controle de versão do código-fonte.  
-Ferramentas de Design (Opcional) Ferramentas como Adobe XD, Sketch, ou Figma para design de interfaces de usuário.  
+????????
 
 
 ## 1.3. Plataforma de operação
@@ -173,8 +168,51 @@ incluir ainda um certo caso de uso e seus relacionamentos, todos os casos de uso
 certo ator.
 
 ### 2.2.2. Fluxos dos casos de uso
-?????
 
+![REQUISITOS FUNCIONAIS](https://github.com/VitorRodi/Projeto-Abex-II/blob/main/ImagensWiki/Requisitos%20Funcionais%20UML.jpeg)  
+
+## Código PlantUML
+@startuml  
+left to right direction  
+skinparam packageStyle rectangle  
+actor Paciente as P  
+actor ProfissionalDeSaude as PS  
+actor SistemaDeAgendamento as S  
+actor Notificacao as N  
+actor SistemaDeInformacoes as SI  
+rectangle "Agendamento de Consultas" {  
+usecase "Agendar Consulta" as UC1  
+usecase "Confirmar Agendamento" as UC2  
+usecase "Cancelar Consulta" as UC3  
+usecase "Registro de Pacientes" as UC4  
+usecase "Notificações Automáticas" as UC5  
+usecase "Acesso a Informações" as UC6  
+usecase "Visualizar Agenda" as UC7  
+usecase "Reagendamento" as UC8  
+}  
+P --> UC1: Solicita agendamento  
+UC1 --> S: Registra consulta  
+S --> UC2: Confirma agendamento  
+S --> UC3: Cancela consulta  
+S --> N: Envia notificação  
+N --> UC5: Gera notificação  
+P --> UC4: Fornece informações  
+PS --> UC4: Atualiza registro de paciente  
+S --> UC7: Consulta agenda  
+PS --> UC7: Visualiza agenda  
+P --> UC8: Solicita reagendamento/cancelamento  
+rectangle "Sistema de Informações" {  
+usecase "Detalhes dos Serviços" as UC9  
+usecase "Profissionais Disponíveis" as UC10  
+usecase "Requisitos Pré-Agendamento" as UC11  
+}  
+SI --> UC9: Fornece detalhes  
+SI --> UC10: Lista profissionais  
+SI --> UC11: Informa requisitos  
+UC6 --> SI: Acessa informações  
+UC7 --> SI: Acessa informações  
+@enduml  
+  
 ## 2.3. Requisitos não-funcionais
 <li>Segurança de Dados:
 O aplicativo garante a segurança e a privacidade das informações dos pacientes, seguindo rigorosos regulamentos de proteção de dados para garantir a confidencialidade e integridades das informações pessoais 
@@ -189,7 +227,6 @@ O aplicativo está disponível e funciona de forma confiável durante as horas d
 <li>Compatibilidade de Dispositivos:
 Certificar-se de que o aplicativo funcione em uma variedade de dispositivos móveis, considerando diferentes tamanhos de tela e sistemas operacionais.   
 
-![REQUISITOS FUNCIONAIS](https://github.com/VitorRodi/Projeto-Abex-II/blob/main/ImagensWiki/Requisitos%20Funcionais%20UML.jpeg)  
 
 ### 2.3.1. Requisitos de desempenho
 ???
@@ -233,3 +270,6 @@ Certificar-se de que o aplicativo funcione em uma variedade de dispositivos móv
 ![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/6.jpg)
 
 # 4. Referências
+
+
+ 
