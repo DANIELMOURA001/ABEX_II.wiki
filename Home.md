@@ -6,30 +6,21 @@
         </td>
         <td>
           <h2>UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ</h2>
-          <p>ESCOLA POLITÉCNICA</p>
+          <p>ESCOLA POLITÉCNICA - Ciência da Computação</p> 
         </td>
       </tr>
     </table>
   </div>
   <h2>ABEx II "Aprendizado Baseado em experiências" </h2>
   <table border="1">
-<th>Ciência da Computação</th>
     <tr>
-      <th>Grupo</th>
+     <h2>Integrantes do Grupo:</th>
     </tr>
     <tr>
-      <td> Bruno Guilherme de Moura<br>Daniel Henrique de Moura<br>Edson Leandro Soares<br>Vitor Rodi</td>
-    </tr>
+      <p> Bruno Guilherme de Moura<br>Daniel Henrique de Moura<br>Edson Leandro Soares<br>Vitor Rodi</td>
+    </tr>Chapecó, 09 de outubro de 2023.
     <h2>Agendamento Posto De Saúde</h2>
     
- <div style="width: 100%; border: 2px solid black; margin: 10px; padding: 10px;">
-    <table>
-      <tr>
-        <td style="vertical-align: top;">
-          <img src="https://github.com/VitorRodi/Abex/blob/9830e77d5007d2fb9a6d8998fd935de992367480/BRASAO_UNO_AZUL.png" width="70" height="85" />
-        </td>
-        <td>
-         
 # 1. Introdução
 
 ## 1.1. Resumo do Projeto - Descrição textual.  
@@ -279,3 +270,6 @@ Certificar-se de que o aplicativo funcione em uma variedade de dispositivos móv
 ![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/6.jpg)
 
 # 4. Referências
+
+
+ 
