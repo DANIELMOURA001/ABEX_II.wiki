@@ -279,7 +279,3 @@ Certificar-se de que o aplicativo funcione em uma variedade de dispositivos móv
 ![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/6.jpg)
 
 # 4. Referências
-
-
- 
-
