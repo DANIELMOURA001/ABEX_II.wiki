@@ -106,11 +106,11 @@ A interface do usuário é projetada de forma a ser intuitiva e de fácil compre
   ?????????
 
 ## 1.6. Funções do produto
-Specific - Específico: Reduzir o tempo médio de espera dos pacientes por atendimento no posto de saúde.  
-Mensurable - Mensurável: Alcançar uma diminuição mensurável de pelo menos 30% no tempo médio de espera dos pacientes por atendimento no posto de saúde.  
-Attainable - Atingível: Utilizar soluções como o agendamento online e otimização dos processos de atendimento para alcançar a meta de redução.  
-Relevant - Relevante: A redução do tempo de espera está alinhada com o objetivo de melhorar a satisfação dos pacientes e a eficiência dos serviços prestados pelo posto de saúde.  
-Time Based - Temporal: Alcançar a redução de 30% no tempo médio de espera até o final de um determinado período.  
+Específico: Reduzir o tempo médio de espera dos pacientes por atendimento no posto de saúde.  
+Mensurável: Alcançar uma diminuição mensurável de pelo menos 30% no tempo médio de espera dos pacientes por atendimento no posto de saúde.  
+Atingível: Utilizar soluções como o agendamento online e otimização dos processos de atendimento para alcançar a meta de redução.  
+Relevante: A redução do tempo de espera está alinhada com o objetivo de melhorar a satisfação dos pacientes e a eficiência dos serviços prestados pelo posto de saúde.  
+Temporal: Alcançar a redução de 30% no tempo médio de espera até o final de um determinado período.  
 
 ## 1.7. Características dos usuários
 Pessoas que necessitam do posto de Saúde.
@@ -160,25 +160,76 @@ Os usuários têm acesso a informações detalhadas sobre os serviços oferecido
 O sistema se integra à agenda de atendimento dos profissionais de saúde, possibilitando a visualização dos horários disponíveis e uma gestão mais eficiente das consultas e procedimentos oferecidos 
 
 <li>Reagendamento e Cancelamento:
-Os pacientes têm a capacidade de reagendar ou cancelar compromissos dentro de um prazo definido, oferecendo flexibilidade e conveniência para lidar com imprevistos e mudanças na agenda.
-### 2.2.1. Diagramas de casos de uso
+Os pacientes têm a capacidade de reagendar ou cancelar compromissos dentro de um prazo definido, oferecendo flexibilidade e conveniência para lidar com imprevistos e mudanças na agenda.  <br />
+<br /> 
+
+### 2.2.1. Diagramas de casos de uso <br />  
+
 Modelo UML de Casos de Uso.
 Incluir todos os casos de uso que se pretende implementar em uma liberação. Pode-se
 incluir ainda um certo caso de uso e seus relacionamentos, todos os casos de uso para um
-certo ator.
+certo ator.  
 
 ### 2.2.2. Fluxos dos casos de uso
 
 ![REQUISITOS FUNCIONAIS](https://github.com/VitorRodi/Projeto-Abex-II/blob/main/ImagensWiki/Requisitos%20Funcionais%20UML.jpeg)  
 
-## Código PlantUML
+## Código PlantUML 
+
+@startuml
+!theme cloudscape-design
+top to bottom direction
+!define BACKGROUND_COLOR white
+skinparam backgroundColor BACKGROUND_COLOR
+actor Atendente as Atendente
+actor Enfermeiro as Enfermeiro
+actor Paciente as Paciente
+actor Médico as Médico
+
+rectangle "SISTEMA DE CONSULTA POSTO DE SAÚDE" as Sistema #white;line:black;line.bold;text:black; {
+  usecase "Distribuir Senha" as senha
+  usecase "Executar Triagem" as FazerTriagem
+  usecase "Aguardar Atendimento" as Esperar
+  usecase "Agendar Consulta" as Consulta
+  usecase "Solicitar Exames" as Exames
+  usecase "Examinar Paciente" as Prescricao
+  usecase "Encaminhamento" as Encaminhamento
+  usecase "Agendar por Telefone" as agendar
+  usecase "Agendar no Local" as agenloc
+  usecase "Ver Batimntos" as Batimentos
+  usecase "Ver Febre" as Febre
+  usecase "Prontuário Médico" as Prontuario
+}
+Prontuario -right-- Paciente #blue;line:blue;line.bold;text:blue
+Atendente -right--- Prontuario #blue;line:blue;line.bold;text:blue
+Paciente -right- Esperar #blue;line:blue;line.bold;text:blue
+Paciente -right- FazerTriagem #blue;line:blue;line.bold;text:blue
+FazerTriagem --right- Enfermeiro #blue;line:blue;line.bold;text:blue
+(Batimentos) --|> (FazerTriagem) #orange;line:orange;line.bold;text:orange
+(Febre) --|> (FazerTriagem) #orange;line:orange;line.bold;text:orange
+Paciente --right- Consulta #blue;line:blue;line.bold;text:blue
+(agenloc) --|> (Consulta) #orange;line:orange;line.bold;text:orange
+(agendar) --|> (Consulta) #orange;line:orange;line.bold;text:orange
+Atendente -right-- senha #blue;line:blue;line.bold;text:blue
+Atendente -- Consulta #blue;line:blue;line.bold;text:blue
+Enfermeiro -- Exames #blue;line:blue;line.bold;text:blue
+Enfermeiro -- Encaminhamento #blue;line:blue;line.bold;text:blue
+Médico -right-- Prescricao #blue;line:blue;line.bold;text:blue
+Médico -right-- Encaminhamento #blue;line:blue;line.bold;text:blue
+Prescricao <... Exames #red;line:red;text:red : <extend>
+FazerTriagem ..> Esperar #red;line:red;text:red : <include>
+Consulta ...> Esperar #red;line:red;text:red : <include>
+FazerTriagem ...> Encaminhamento #red;line:red;text:red : <include>
+Prontuario ...> Prescricao #red;line:red;text:red : <include>
+@enduml
+
+ 
 @startuml  
 left to right direction  
 skinparam packageStyle rectangle  
 actor Paciente as P  
 actor ProfissionalDeSaude as PS  
 actor SistemaDeAgendamento as S  
-actor Notificacao as N  
 actor SistemaDeInformacoes as SI  
 rectangle "Agendamento de Consultas" {  
 usecase "Agendar Consulta" as UC1  
@@ -190,27 +241,25 @@ usecase "Acesso a Informações" as UC6
 usecase "Visualizar Agenda" as UC7  
 usecase "Reagendamento" as UC8  
 }  
-P --> UC1: Solicita agendamento  
-UC1 --> S: Registra consulta  
-S --> UC2: Confirma agendamento  
-S --> UC3: Cancela consulta  
-S --> N: Envia notificação  
-N --> UC5: Gera notificação  
-P --> UC4: Fornece informações  
-PS --> UC4: Atualiza registro de paciente  
-S --> UC7: Consulta agenda  
-PS --> UC7: Visualiza agenda  
-P --> UC8: Solicita reagendamento/cancelamento  
+P --> UC1  
+UC1 --> S  
+S --> UC2  
+S --> UC3  
+P --> UC4  
+PS --> UC4  
+S --> UC7  
+PS --> UC7  
+P --> UC8  
 rectangle "Sistema de Informações" {  
 usecase "Detalhes dos Serviços" as UC9  
 usecase "Profissionais Disponíveis" as UC10  
 usecase "Requisitos Pré-Agendamento" as UC11  
 }  
-SI --> UC9: Fornece detalhes  
-SI --> UC10: Lista profissionais  
-SI --> UC11: Informa requisitos  
-UC6 --> SI: Acessa informações  
-UC7 --> SI: Acessa informações  
+SI--> UC9  
+SI --> UC10  
+SI --> UC11  
+UC6 --> SI  
+UC7 --> SI  
 @enduml  
   
 ## 2.3. Requisitos não-funcionais
