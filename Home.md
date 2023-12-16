@@ -1,6 +1,6 @@
 <div style="width: 100%; border: 2px solid black; margin: 10px; padding: 10px;">
     <table>
-      <tr>
+      <tr> 
         <td style="vertical-align: top;">
           <img src="https://github.com/VitorRodi/Abex/blob/9830e77d5007d2fb9a6d8998fd935de992367480/BRASAO_UNO_AZUL.png" width="70" height="85" />
         </td>
@@ -142,7 +142,14 @@ Pessoas que necessitam do posto de Saúde.
 ??
 
 ### 2.1.2. Requisitos para interfaces gráficas de usuário
-????
+# WireFramer Mockups
+
+| ![WireFramer-Mockup 1](https://github.com/VitorRodi/Projeto-Abex-II/blob/main/WireFramer-Mockup/1.png) | ![WireFramer-Mockup 2](https://github.com/VitorRodi/Projeto-Abex-II/blob/main/WireFramer-Mockup/2.png) | ![WireFramer-Mockup 3](https://github.com/VitorRodi/Projeto-Abex-II/blob/main/WireFramer-Mockup/3.png) | ![WireFramer-Mockup 4](https://github.com/VitorRodi/Projeto-Abex-II/blob/main/WireFramer-Mockup/4.png) | ![WireFramer-Mockup 5](https://github.com/VitorRodi/Projeto-Abex-II/blob/main/WireFramer-Mockup/5.png) |
+| --- | --- | --- | --- | --- |
+| ![WireFramer-Mockup 6](https://github.com/VitorRodi/Projeto-Abex-II/blob/main/WireFramer-Mockup/6.png) | ![WireFramer-Mockup 7](https://github.com/VitorRodi/Projeto-Abex-II/blob/main/WireFramer-Mockup/7.png) | ![WireFramer-Mockup 8](https://github.com/VitorRodi/Projeto-Abex-II/blob/main/WireFramer-Mockup/8.png) | ![WireFramer-Mockup 9](https://github.com/VitorRodi/Projeto-Abex-II/blob/main/WireFramer-Mockup/9.png) | |
+
+
+
 ## 2.2. Requisitos funcionais
 <li>Agendamento de Consultas:
 Os pacientes podem facilmente agendar consultas médicas, exames e procedimentos por meio do aplicativo, garantindo conveniência e rapidez no agendamento de atendimentos na área da saúde. 
@@ -161,107 +168,28 @@ O sistema se integra à agenda de atendimento dos profissionais de saúde, possi
 
 <li>Reagendamento e Cancelamento:
 Os pacientes têm a capacidade de reagendar ou cancelar compromissos dentro de um prazo definido, oferecendo flexibilidade e conveniência para lidar com imprevistos e mudanças na agenda.  <br />
-<br /> 
-
-### 2.2.1. Diagramas de casos de uso <br />  
+<br /> ### 2.2.1. Diagramas de casos de uso <br />  
 
 Modelo UML de Casos de Uso.
 Incluir todos os casos de uso que se pretende implementar em uma liberação. Pode-se
 incluir ainda um certo caso de uso e seus relacionamentos, todos os casos de uso para um
 certo ator.  
 
-### 2.2.2. Fluxos dos casos de uso
-
-![REQUISITOS FUNCIONAIS](https://github.com/VitorRodi/Projeto-Abex-II/blob/main/ImagensWiki/Requisitos%20Funcionais%20UML.jpeg)  
-
-## Código PlantUML 
-
-@startuml
-!theme cloudscape-design
-top to bottom direction
-!define BACKGROUND_COLOR white
-skinparam backgroundColor BACKGROUND_COLOR
-actor Atendente as Atendente
-actor Enfermeiro as Enfermeiro
-actor Paciente as Paciente
-actor Médico as Médico
-
-rectangle "SISTEMA DE CONSULTA POSTO DE SAÚDE" as Sistema #white;line:black;line.bold;text:black; {
-  usecase "Distribuir Senha" as senha
-  usecase "Executar Triagem" as FazerTriagem
-  usecase "Aguardar Atendimento" as Esperar
-  usecase "Agendar Consulta" as Consulta
-  usecase "Solicitar Exames" as Exames
-  usecase "Examinar Paciente" as Prescricao
-  usecase "Encaminhamento" as Encaminhamento
-  usecase "Agendar por Telefone" as agendar
-  usecase "Agendar no Local" as agenloc
-  usecase "Ver Batimntos" as Batimentos
-  usecase "Ver Febre" as Febre
-  usecase "Prontuário Médico" as Prontuario
-}
-Prontuario -right-- Paciente #blue;line:blue;line.bold;text:blue
-Atendente -right--- Prontuario #blue;line:blue;line.bold;text:blue
-Paciente -right- Esperar #blue;line:blue;line.bold;text:blue
-Paciente -right- FazerTriagem #blue;line:blue;line.bold;text:blue
-FazerTriagem --right- Enfermeiro #blue;line:blue;line.bold;text:blue
-(Batimentos) --|> (FazerTriagem) #orange;line:orange;line.bold;text:orange
-(Febre) --|> (FazerTriagem) #orange;line:orange;line.bold;text:orange
-Paciente --right- Consulta #blue;line:blue;line.bold;text:blue
-(agenloc) --|> (Consulta) #orange;line:orange;line.bold;text:orange
-(agendar) --|> (Consulta) #orange;line:orange;line.bold;text:orange
-Atendente -right-- senha #blue;line:blue;line.bold;text:blue
-Atendente -- Consulta #blue;line:blue;line.bold;text:blue
-Enfermeiro -- Exames #blue;line:blue;line.bold;text:blue
-Enfermeiro -- Encaminhamento #blue;line:blue;line.bold;text:blue
-Médico -right-- Prescricao #blue;line:blue;line.bold;text:blue
-Médico -right-- Encaminhamento #blue;line:blue;line.bold;text:blue
-Prescricao <... Exames #red;line:red;text:red : <extend>
-FazerTriagem ..> Esperar #red;line:red;text:red : <include>
-Consulta ...> Esperar #red;line:red;text:red : <include>
-FazerTriagem ...> Encaminhamento #red;line:red;text:red : <include>
-Prontuario ...> Prescricao #red;line:red;text:red : <include>
-@enduml
-
- 
-@startuml  
-left to right direction  
-skinparam packageStyle rectangle  
-actor Paciente as P  
-actor ProfissionalDeSaude as PS  
-actor SistemaDeAgendamento as S  
-actor SistemaDeInformacoes as SI  
-rectangle "Agendamento de Consultas" {  
-usecase "Agendar Consulta" as UC1  
-usecase "Confirmar Agendamento" as UC2  
-usecase "Cancelar Consulta" as UC3  
-usecase "Registro de Pacientes" as UC4  
-usecase "Notificações Automáticas" as UC5  
-usecase "Acesso a Informações" as UC6  
-usecase "Visualizar Agenda" as UC7  
-usecase "Reagendamento" as UC8  
-}  
-P --> UC1  
-UC1 --> S  
-S --> UC2  
-S --> UC3  
-P --> UC4  
-PS --> UC4  
-S --> UC7  
-PS --> UC7  
-P --> UC8  
-rectangle "Sistema de Informações" {  
-usecase "Detalhes dos Serviços" as UC9  
-usecase "Profissionais Disponíveis" as UC10  
-usecase "Requisitos Pré-Agendamento" as UC11  
-}  
-SI--> UC9  
-SI --> UC10  
-SI --> UC11  
-UC6 --> SI  
-UC7 --> SI  
-@enduml  
+### 2.2.2. Fluxos dos casos de uso  
   
+Caso de Uso Dona Ana  
+     Dona Ana, uma senhora idosa de cabelos grisalhos, conhecida no posto de saúde do bairro. Com ela enfrenta pacientemente as longas filas e os constantes atrasos no atendimento, desafios que se tornam quase rotineiros em sua vida.
+Ao chegar ao posto, Dona Ana faz questão de agendar suas consultas previamente, mas, mesmo assim, as esperas eram inevitáveis. O agendamento, muitas vezes feito por telefone, é um desafio para ela as horas de espera.
+Após a triagem, onde sua pressão arterial e temperatura são medidas, Dona Ana se dirigia à sala de espera, onde a visão das grandes filas se tornava um lembrete constante do desafio que enfrenta. 
+As senhas distribuídas pelo posto ajudavam a organizar a ordem de atendimento, mas nem sempre garantem uma espera curta. Dona Ana, enquanto aguarda, observa as longas filas serem pouco a pouco vencidas, transformando aquele ambiente em uma pequena comunidade temporária.
+Quando finalmente sua senha é chamada, Dona Ana, segue para a sala de consulta. Durante a consulta, é realizada perguntas sobre o histórico médico, sintomas e queixas atuais. O profissional de saúde fará um exame físico, solicitará exames complementares, se necessário, e fornecerá orientações e tratamentos adequados.
+No entanto, não raro, o tempo de espera se estende ainda mais se o médico precisasse realizar exames complementares. 
+Ao final da consulta, ela recebe sua prescrição médica, com instruções claras sobre o uso dos medicamentos. Dependendo da gravidade do caso, Dona Ana é encaminhada para outros especialistas ou serviços de saúde, ampliando ainda mais sua jornada pelo sistema de atendimento.
+Mesmo diante das adversidades, Dona Ana mantenha uma disposição admirável. Ela é a personificação da resiliência diante das filas intermináveis e dos atrasos no atendimento, mostrando que, mesmo nas dificuldades do sistema de saúde, é possível encontrar humanidade e solidariedade.
+![REQUISITOS FUNCIONAIS](https://github.com/VitorRodi/Projeto-Abex-II/blob/main/Entregas/Caso%20de%20Uso%20Dona%20Ana%20entregue%20dia%2014-12-2023.jpeg)    
+  
+    
+
 ## 2.3. Requisitos não-funcionais
 <li>Segurança de Dados:
 O aplicativo garante a segurança e a privacidade das informações dos pacientes, seguindo rigorosos regulamentos de proteção de dados para garantir a confidencialidade e integridades das informações pessoais 
@@ -292,7 +220,63 @@ Certificar-se de que o aplicativo funcione em uma variedade de dispositivos móv
 ## 2.4. Objetos/Classes
 ??
 ### 2.4.1. Modelo Conceitual
-??
+![REQUISITOS FUNCIONAIS](https://github.com/VitorRodi/Projeto-Abex-II/blob/main/Modelo%20conceitual.png)  
+  
+Codigo PlantUml:    
+    
+@startuml  
+
+class Paciente {  
+
+}  
+class ProfissionalDeSaude {  
+
+
+nome  
+especialidade  
+}  
+class Consulta {  
+
+
+dataHora  
+status  
+}  
+class SistemaDeAgendamento {  
+
+AgendarConsulta  
+ConfirmarAgendamento  
+CancelarConsulta  
+}  
+class SistemaDeInformacoes {  
+
+DetalhesDosServicos()  
+ProfissionaisDisponiveis()  
+RequisitosPreAgendamento()  
+}  
+class NotificacaoAutomatica {  
+
+
+mensagem  
+}  
+class Paciente {  
+
+
+nome  
+endereco  
+notificacoes  
+}  
+Paciente "1" -- "*" NotificacaoAutomatica : recebe  
+
+class Agenda {  
+
+
+consultas  
+}  
+Paciente "1" -- "1" Agenda : possui  
+ProfissionalDeSaude "1" -- "1" Agenda : possui  
+  
+@enduml    
+  
 
 ### 2.4.2. DSS – Diagramas de Sequência do Sistema
 ??
@@ -302,8 +286,7 @@ Certificar-se de que o aplicativo funcione em uma variedade de dispositivos móv
 ### 2.4.4. Classes de Implementação
 ??
 
-# 3. Análise de UCP
-??
+# 3. Análise de UCP  
 
 ## MATRIZ CSD
 ![MATRIZ CSD](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/MATRIZ%20CSD.png)
@@ -312,11 +295,9 @@ Certificar-se de que o aplicativo funcione em uma variedade de dispositivos móv
 ![PROCESSO BPMN](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/PROCESSO%20BPMN.jpeg)
 
 ## REQUISITOS FUNCIONAIS NÃO FUNCIONAIS
-![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/2.jpg)
-![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/3.jpg)
-![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/4.jpg)
-![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/5.jpg)
-![REQUISITOS FUNCIONAIS NÃO FUNCIONAIS](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/6.jpg)
+
+| ![Requisito 1](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/2.jpg) | ![Requisito 2](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/3.jpg) | ![Requisito 3](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/4.jpg) | ![Requisito 4](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/5.jpg) | ![Requisito 5](https://github.com/VitorRodi/Abex/blob/main/ImagensWiki/Funcionais%26N%C3%A3oFuncionais/6.jpg) |
+
 
 # 4. Referências
 
